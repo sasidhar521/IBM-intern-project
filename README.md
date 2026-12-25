@@ -16,4 +16,4 @@ python main.py
 ```
 
 ## Result
-![QBER vs interception](images/qber_vs_eve.png)
+![QBER vs interception](image/qber_vs_eve.png)
